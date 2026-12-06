@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "362778858406",
+    "project_id": "daust-messengers-ea549",
+    "storage_bucket": "daust-messengers-ea549.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362778858406:android:51092c0a3c8b1d3e58b567",
+        "android_client_info": {
+          "package_name": "edu.daust.messengers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "362778858406-s0498bg69m5t4pe1hlot25cs5vkamq1b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpRE2sqQN15UQoCl0uhUbdj0rFWhRnvrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "362778858406-s0498bg69m5t4pe1hlot25cs5vkamq1b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

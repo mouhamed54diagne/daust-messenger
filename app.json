@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "DAUST Messengers",
+    "slug": "daust-messengers",
+    "platforms": ["android", "ios"],
+    "android": { 
+      "package": "edu.daust.messengers", 
+      "googleServicesFile": "./google-services.json" }
+      ,
+    "ios": { "bundleIdentifier": "edu.daust.messengers" },
+    "scheme": "daust",
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", {
+        "photosPermission": "DAUST Messenger accède à ta photothèque uniquement quand tu touches 📎, pour joindre une photo à ta conversation.",
+        "cameraPermission": "DAUST Messenger utilise la caméra uniquement quand tu touches 📷, pour prendre une photo et l'envoyer dans la conversation."
+      }],
+      ["expo-location", {
+        "locationWhenInUsePermission": "DAUST Messenger lit ta position une seule fois, quand tu touches 📍, pour l'envoyer à ton contact."
+      }],
+      ["expo-notifications", { "color": "#1f6feb" }]
+    ]
+  }
+}
